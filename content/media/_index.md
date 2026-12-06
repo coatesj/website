@@ -82,6 +82,4 @@ PharmaCast. [An Open Research Overview](https://podcasts.apple.com/us/podcast/re
 
 Grey Lit Cafe. [Understanding preprints](https://bit.ly/grey-lit-podcast)
 
-ACSE. [What does it cost when knowledge is not open?]([Understanding preprints](https://bit.ly/grey-lit-podcast)
-
-
+ACSE. [What does it cost when knowledge is not open?](https://www.youtube.com/watch?v=rO_3zdrvOmU)
