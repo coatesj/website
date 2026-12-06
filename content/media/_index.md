@@ -65,6 +65,12 @@ Think tank urges academic publishing reform to save £30m [Research Professional
 
 How Different Are Preprints from their Published Versions? [Research Square](https://www.researchsquare.com/blog/how-different-are-preprints-from-their-published-versions)
 
+Preprints are surging: how will science deal with the deluge? [Nature News](https://www.nature.com/articles/d41586-026-03881-8?error=cookies_not_supported&code=153ae58f-d5a6-49aa-8b18-71f7f5d8f7fe)
+ 
+NIH draft policy to propose mandatory preprints [BioWorld](https://www.bioworld.com/articles/735764-nih-draft-policy-to-propose-mandatory-preprints?v=preview)
+
+Preprint-centric publishing model gets major boost [Nature News](https://www.nature.com/articles/d41586-026-03445-w)
+
 Podcast or video appearances 
 ---------------------------
 
@@ -77,5 +83,5 @@ PharmaCast. [An Open Research Overview](https://podcasts.apple.com/us/podcast/re
 Grey Lit Cafe. [Understanding preprints](https://bit.ly/grey-lit-podcast)
 
 ACSE. [What does it cost when knowledge is not open?]([Understanding preprints](https://bit.ly/grey-lit-podcast)
-)
+
 
